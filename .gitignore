@@ -1,0 +1,4 @@
+vprofilekey
+vprofilekey.pub
+.terraform/
+*.tfstate*
